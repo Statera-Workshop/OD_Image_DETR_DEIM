@@ -1,0 +1,11 @@
+{
+ "model": "DEIM__s2",
+ "mAP50": 0.9588,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "configs/deim_dfine/deim_hgnetv2_s_coco.yml",
+ "init": "deim_dfine_hgnetv2_s_coco.pth",
+ "epochs": 30,
+ "seed": 2,
+ "commit": "09d35d53d39ee3145a1e61e3a989b28b9468d1dd"
+}
